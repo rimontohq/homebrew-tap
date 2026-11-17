@@ -2,8 +2,8 @@
 class Rimonto < Formula
   desc "Repair shop's Rimonto API from a terminal"
   homepage "https://developers.rimonto.app/cli/"
-  url "https://github.com/rimontohq/rm-cli/releases/download/v0.1.4/rimonto-0.1.4.tgz"
-  sha256 "6a6a889169140882e7f329e6bbe72027b43857f623f5395bf1e4e4e63cedc370"
+  url "https://github.com/rimontohq/rm-cli/releases/download/v0.1.5/rimonto-0.1.5.tgz"
+  sha256 "58717462508b7264dfe501ae28b7a5c860060b14103b2e9715987c3c0840f79c"
   license "MIT"
 
   depends_on "node"
